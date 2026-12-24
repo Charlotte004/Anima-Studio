@@ -2,9 +2,9 @@
 
 Windows x64에서 ComfyUI를 이용해 프롬프트와 이미지를 관리하는 한국어 데스크톱 앱입니다.
 
-## v1.08 · 빌드 1.0.8.1
+## v1.08 · 빌드 1.0.8.2
 
-- **기존 사용자**는 [앱 업데이트 ZIP](https://raw.githubusercontent.com/Charlotte004/Anima-Studio/main/downloads/Anima-Studio-1.08-Windows-x64.zip)을 받아 압축을 푼 뒤, 앱을 닫고 기존 폴더의 `Anima Studio.exe`를 교체하세요. 같은 버전이라도 왼쪽 위에 ↻ 표시가 없으면 한 번 교체해야 합니다.
+- **기존 사용자**는 [앱 업데이트 ZIP](https://raw.githubusercontent.com/Charlotte004/Anima-Studio/main/downloads/Anima-Studio-1.08-Windows-x64.zip)을 받아 압축을 푼 뒤, 앱을 닫고 기존 폴더의 `Anima Studio.exe`를 교체하세요. 같은 버전이라도 왼쪽 위에 ↻ 표시가 없거나 업데이트 시 보안 연결 오류가 나면 한 번 교체해야 합니다.
 - **처음 사용자**는 모델과 ComfyUI가 함께 들어 있는 Windows NVIDIA 전체 패키지가 필요합니다. 압축을 C:\AI 같은 짧은 경로에 모두 풀고 `Anima Studio.exe`를 실행하세요. 로컬 연결 후 ‘아푸 예시’에서 이미지 생성을 누르면 됩니다. GitHub의 앱 업데이트 ZIP에는 모델과 ComfyUI가 들어 있지 않습니다.
 - Windows 10 또는 11 x64, .NET Framework 4.8, 호환 NVIDIA 그래픽 카드와 드라이버가 필요합니다. 전체 패키지를 풀면 약 11.88GB이며 작업 공간이 추가로 필요합니다.
 
@@ -20,4 +20,4 @@ Windows x64에서 ComfyUI를 이용해 프롬프트와 이미지를 관리하는
 업데이트 확인과 다운로드는 GitHub로 연결됩니다. 이때 프롬프트, 생성 이미지, 원본 참조와 계정 정보는 전송하지 않습니다. 앱이 인터넷에 연결되지 않아도 준비된 모델로 로컬 생성을 할 수 있습니다. 전체 패키지는 비상업용이며 구성 요소별 출처와 이용 조건은 동봉된 NOTICE.txt 및 라이선스 문서를 참고하세요.
 
 앱 업데이트 ZIP의 SHA-256  
-`DE981BE7886650B3B48E45FD354582A381FF6E0BD00328397FAC8BE65906C546`
+`7605D820D0B0B30E5F4373AE3A853065BBB7FAE651E497C90DE4F4CC8E101116`
